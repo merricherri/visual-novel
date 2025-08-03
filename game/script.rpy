@@ -1,4 +1,4 @@
-﻿# The script of the game goes in this file.
+# The script of the game goes in this file.
 
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
@@ -20,6 +20,8 @@ label start:
     "I never really knew much about the outside. My extreme anxiety could never talk to anyone."
     "I never really knew much about the outside. My extreme anxiety could never talk to anyone. Well except my dad."
     ""
+    ""
+
 
     label the_question:                                     #SCREEN 2
         show eileen concerned at left with move
@@ -42,7 +44,7 @@ label start:
 label question_selector:
     $ NumberGenerator = renpy.random.randint(1, 3)
     if NumberGenerator == 3:
-        $ repeat_question = "What?"
+        $ repeat_question = "bbcv?"
     elif NumberGenerator >= 2 and NumberGenerator < 3 or NumberGenerator == 5:
         $ repeat_question = "Say that again?"
     else:
